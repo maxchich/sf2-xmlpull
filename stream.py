@@ -58,7 +58,7 @@ def copy_button(text):
         height=60
     )
     
-st.title("SF2 DAT ↔ XML Converter")
+st.title("SHADOW FIGHT 2 AURA FARMER")
 
 st.write(
     "Convert Soundfall save files between DAT and XML formats."
