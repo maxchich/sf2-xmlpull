@@ -1,7 +1,7 @@
 import streamlit as st
 
-from sf2xml import convert_sf_to_xml
-from xml2sf import convert_xml_to_sf
+from sf22xml import convert_sf_to_xml
+from xml22sf import convert_xml_to_sf
 
 
 st.title("DAT ↔ XML Converter")
