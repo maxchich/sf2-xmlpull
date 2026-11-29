@@ -11,7 +11,7 @@ try:
         sf2xml_file = f.read()
 
     st.sidebar.download_button(
-        label="⬇ Download DAT → XML Terminal Script",
+        label="DAT to XML CMD script",
         data=sf2xml_file,
         file_name="sf2xml.py",
         mime="text/plain"
@@ -21,7 +21,7 @@ try:
         xml2sf_file = f.read()
 
     st.sidebar.download_button(
-        label="⬇ Download XML → DAT Terminal Script",
+        label="XML to DAT CMD Script",
         data=xml2sf_file,
         file_name="xml2sf.py",
         mime="text/plain"
